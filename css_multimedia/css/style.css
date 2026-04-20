@@ -1,0 +1,332 @@
+/* ============================================
+
+CSS FUNDAMENTALS — PROFILE CARD
+
+ITE 170 — Multimedia & Web Development
+
+============================================ */
+
+
+/* RESET — remove default browser spacing */
+
+*, *::before, *::after {
+
+margin: 0;
+
+padding: 0;
+
+box-sizing: border-box;
+
+}
+
+
+/* CENTER EVERYTHING ON THE PAGE */
+
+body {
+
+font-family: Arial, sans-serif;
+
+background: #0a0a0a;
+
+color: #f5f5f7;
+
+min-height: 100vh;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+padding: 20px;
+
+background-image: radial-gradient(
+
+rgba(191, 90, 242, 0.08) 1px,
+
+transparent 1px
+
+);
+
+background-size: 20px 20px;
+
+}
+
+
+/* THE CARD */
+
+.card {
+
+width: 360px;
+
+max-width: 100%;
+
+background: #1c1c1e;
+
+border-radius: 24px;
+
+overflow: hidden;
+
+box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+
+text-align: center;
+
+transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+
+.card:hover {
+
+transform: translateY(-8px);
+
+box-shadow: 0 30px 80px rgba(191, 90, 242, 0.15);
+
+}
+
+
+/* COVER BANNER — gradient background */
+
+.cover {
+
+height: 120px;
+
+background: linear-gradient(135deg, #667eea, #764ba2);
+
+}
+
+
+/* AVATAR — overlaps the cover */
+
+.avatar {
+
+width: 90px;
+
+height: 90px;
+
+background: #2c2c2e;
+
+border-radius: 50%;
+
+border: 4px solid #1c1c1e;
+
+margin: -45px auto 0;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+overflow: hidden;
+
+}
+
+
+
+.avatar-emoji img {
+
+width: 100%;
+
+height: 100%;
+
+object-fit: cover;
+
+border-radius: 50%;
+
+}
+
+
+.avatar-emoji {
+
+font-size: 2.5rem;
+
+}
+
+
+/* USER INFO */
+
+.info {
+
+padding: 16px 24px;
+
+}
+
+
+.name {
+
+font-size: 1.3rem;
+
+font-weight: 700;
+
+margin-bottom: 2px;
+
+}
+
+
+.title {
+
+font-size: 0.85rem;
+
+color: #bf5af2;
+
+font-weight: 600;
+
+margin-bottom: 10px;
+
+}
+
+
+.bio {
+
+font-size: 0.82rem;
+
+color: #86868b;
+
+line-height: 1.5;
+
+}
+
+
+/* FOLLOW BUTTON */
+
+.follow-btn {
+
+margin-top: 14px;
+
+padding: 10px 32px;
+
+background: #bf5af2;
+
+color: #fff;
+
+border: none;
+
+border-radius: 20px;
+
+font-size: 0.85rem;
+
+font-weight: 600;
+
+cursor: pointer;
+
+transition: background 0.2s, transform 0.2s;
+
+}
+
+
+.follow-btn:hover {
+
+background: #a845db;
+
+transform: scale(1.05);
+
+}
+
+
+/* STATS ROW — Flexbox layout */
+
+.stats {
+
+display: flex;
+
+justify-content: space-around;
+
+padding: 20px 24px;
+
+border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+}
+
+
+/* EACH STAT — stacked number + label */
+
+.stat {
+
+display: flex;
+
+flex-direction: column;
+
+align-items: center;
+
+gap: 2px;
+
+}
+
+
+.stat-number {
+
+font-size: 1.1rem;
+
+font-weight: 700;
+
+}
+
+
+.stat-label {
+
+font-size: 0.7rem;
+
+color: #86868b;
+
+text-transform: uppercase;
+
+letter-spacing: 0.05em;
+
+}
+
+
+/* SOCIAL LINKS ROW */
+
+.socials {
+
+display: flex;
+
+justify-content: center;
+
+gap: 12px;
+
+padding: 20px 24px 24px;
+
+}
+
+
+/* EACH SOCIAL BUTTON */
+
+.social-btn {
+
+width: 44px;
+
+height: 44px;
+
+background: rgba(255, 255, 255, 0.06);
+
+border-radius: 12px;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+font-size: 1.2rem;
+
+text-decoration: none;
+
+transition: background 0.2s, transform 0.2s;
+
+}
+
+
+/* HOVER STATE */
+
+.social-btn:hover {
+
+background: rgba(191, 90, 242, 0.2);
+
+transform: translateY(-2px);
+
+}
+
